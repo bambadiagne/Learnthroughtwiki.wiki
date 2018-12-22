@@ -1,1 +1,1 @@
-Welcome to the testC wiki!
+Welcome to the Learningthroughtwiki wiki!
