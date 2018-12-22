@@ -1,1 +1,1 @@
-Bonjour
+Bonjour je m'appelle Ahmadou Bamba Diagne.Je veux faire un projet qui s'articule sur la gestion de recrutement de travailleurs et d'annonce pour les quincailleries.Ce logiciel gerera la communication entre le client et le travailleur
