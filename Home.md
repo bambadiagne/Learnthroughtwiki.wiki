@@ -1,1 +1,1 @@
-Welcome to the Learningthroughtwiki wiki!
+Ceci est un projet de création d'un site web de recrutement d'emplois et d'annonce pour les quincailleries.
