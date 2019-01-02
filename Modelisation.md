@@ -1,1 +1,1 @@
-Hello
+![Diagramme_SWOT](https://github.com/bambadiagne/Learnthroughtwiki/blob/master/DiagrammeSWOT.PNG)
