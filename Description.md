@@ -1,1 +1,3 @@
-Le projet s'articule sur la gestion de recrutement de travailleurs et d'annonce pour les quincailleries.Ce logiciel gérera la communication entre le client et le travailleur(ouvriers).Supposons qu'il y a une personne X ayant des problemes de réparation. Celui-ci contactera l'agence qui lui fournira le travailleur(ouvrier) qui se chargera des reparations.Elle permettra aussi aux quincailleries d'avoir de la visibilité
+Le projet s'articule sur la gestion de recrutement de travailleurs et d'annonce pour les quincailleries.Ce logiciel gérera la communication entre le client et le travailleur(ouvriers).Supposons qu'il y a une personne X ayant des problèmes de réparation. Celui-ci contactera l'agence qui lui fournira le travailleur(ouvrier) qui se chargera des reparations. Elle permettra aussi aux quincailleries d'avoir de la visibilité pour vendre leurs produits
+
+![DiagrammeSWOT](https://github.com/bambadiagne/Learnthroughtwiki/blob/master/DiagrammeSWOT1.PNG)
